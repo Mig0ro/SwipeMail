@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "SwipeMail",
+  "version": "0.1.0",
+  "description": "Swiping through emails"
+  "action":{
+    "default_popup": "popup.html"
+  }
+}
