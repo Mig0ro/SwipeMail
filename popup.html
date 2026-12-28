@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SwipeMail</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <span class="brand">SwipeMail</span>
+      <span id="counter" class="counter">0 / 0</span>
+    </header>
+
+    <section id="card-area" class="card-area"></section>
+
+    <footer class="controls">
+      <button id="btn-trash" type="button">Trash / Archive</button>
+      <button id="btn-undo" type="button" disabled>Undo</button>
+      <button id="btn-keep" type="button">Keep</button>
+    </footer>
+  </main>
+
+  <script src="mockEmails.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
